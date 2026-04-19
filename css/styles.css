@@ -1,0 +1,17 @@
+body {
+    background-color: #121212;
+    color: #f0e68c;
+}
+header, footer {
+    background-color: #1c1c1c;
+    padding: 10px;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
